@@ -1,0 +1,5 @@
+.git
+.gitignore
+readme.md
+docker-compose.yml
+cloud-socket-test
